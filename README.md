@@ -50,8 +50,8 @@ Um documento urgente com leitura duvidosa **não** é enviado direto à emergên
 
 ## 🌐 Nosso Website / Demonstração
 
-- 🚀 **Demonstração Online:** Em breve
-- 📺 **Vídeo de Apresentação:** Em breve
+- 🚀 **Demonstração Online:** [Mediflow MVP](https://mediflow-gryd.onrender.com/processar)
+- 📺 **Vídeo de Apresentação:** [Vídeo Pitch](https://www.youtube.com/watch?v=JBNhgs-bj18)
 
 
 
